@@ -1,3 +1,3 @@
 Adding a coin is free-of-charge and can be done manually.
 
-> add notes here
+See [Supported coins](https://github.com/koh-gt/uvg/wiki/Supported-coins)
